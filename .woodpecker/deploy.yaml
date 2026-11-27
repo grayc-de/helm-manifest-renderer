@@ -14,7 +14,7 @@ when:
 
 steps:
   image:
-    image: kokuwaio/buildctl:v0.28.0
+    image: git.grayc.dev/grayc-devops/woodpecker-buildctl:v0.31.0
     settings:
       platform: linux/amd64
       name: git.grayc.dev/grayc-devops/helm-manifest-renderer:latest
@@ -24,7 +24,7 @@ steps:
           password: {from_secret: CONTAINER_REGISTRY_PASSWORD}
 
   image-dockerhub:
-    image: kokuwaio/buildctl:v0.28.0
+    image: git.grayc.dev/grayc-devops/woodpecker-buildctl:v0.31.0
     settings:
       platform: linux/amd64
       name: docker.io/graycgmbh/helm-manifest-renderer:latest

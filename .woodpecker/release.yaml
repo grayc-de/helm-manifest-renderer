@@ -25,7 +25,7 @@ steps:
           type: text/plain
 
   image:
-    image: kokuwaio/buildctl:v0.28.0
+    image: git.grayc.dev/grayc-devops/woodpecker-buildctl:v0.31.0
     depends_on: [build]
     settings:
       platform: linux/amd64
@@ -38,7 +38,7 @@ steps:
           password: {from_secret: CONTAINER_REGISTRY_PASSWORD}
 
   image-ghcr:
-    image: kokuwaio/buildctl:v0.28.0
+    image: git.grayc.dev/grayc-devops/woodpecker-buildctl:v0.31.0
     depends_on: [build]
     settings:
       platform: linux/amd64
@@ -51,7 +51,7 @@ steps:
           password: {from_secret: GITHUB_SYNC_TOKEN}
 
   image-dockerhub:
-    image: kokuwaio/buildctl:v0.28.0
+    image: git.grayc.dev/grayc-devops/woodpecker-buildctl:v0.31.0
     depends_on: [build]
     settings:
       platform: linux/amd64
